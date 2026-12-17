@@ -5,6 +5,9 @@
 #include <QKeySequence>
 #include <QLocale>
 #include <QNetworkInterface>
+#include <QSysInfo>
+#include <QStringList>
+#include <QVariantMap>
 #include <QStandardPaths>
 #include <QSystemTrayIcon>
 #include <QMenu>
